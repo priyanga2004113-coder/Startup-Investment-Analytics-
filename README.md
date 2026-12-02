@@ -1,4 +1,4 @@
-# Startup-Investment-Analytics-
+
 # Startup Investment Analytics (2020–2025)
 
 ## Project Overview
@@ -8,14 +8,11 @@ Startup Investment Analytics is a data analysis project focused on understanding
 - Python – Data Cleaning and Data Analysis
 - Pandas, NumPy – Data Processing
 - Power BI – Data Visualization and Dashboard Development
-- Excel – Data Handling
 
 ## Dataset Information
 - Dataset: Indian Startup Funding (2020–2025)
 - Records: 1,100 rows
 - Columns: 12
-- Missing Values: 0 (after cleaning)
-- Duplicate Records: 0 (after cleaning)
 
 ## Project Objectives
 - Analyze startup investments across different industries and cities.
@@ -24,13 +21,6 @@ Startup Investment Analytics is a data analysis project focused on understanding
 - Compare investments across different funding stages.
 - Analyze investor participation.
 - Identify industries attracting the highest investments.
-
-## Data Cleaning & Preparation
-- Handled missing values.
-- Removed duplicate records.
-- Standardized dataset values.
-- Processed investment amount and date columns.
-- Prepared data for further analysis and visualization.
 
 ## Power BI Dashboard
 
